@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fashion Store System</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <h1>Fashion Store Management</h1>
+</header>
+
+<div class="container">
+
+  <div class="card">
+    <h2>Dashboard</h2>
+    <p>Total Products: <span id="totalProducts">0</span></p>
+    <p>Total Sales: GHS <span id="totalSales">0</span></p>
+  </div>
+
+  <div class="card">
+    <h2>Quick Sale</h2>
+
+    <input type="text" id="productName" placeholder="Product Name">
+
+    <input type="number" id="quantity" placeholder="Quantity">
+
+    <button onclick="createSale()">Complete Sale</button>
+  </div>
+
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
